@@ -1,0 +1,32 @@
+contaminant,matrix,n,detected
+Aflatoxin B1,Butter,23,17
+Aflatoxin B1,Cheese,35,2
+Aflatoxin B1,Milk,27,2
+Aflatoxin B2,Butter,22,3
+Aflatoxin B2,Cheese,38,4
+Aflatoxin B2,Milk,26,24
+Aflatoxin G1,Butter,22,15
+Aflatoxin G1,Cheese,38,2
+Aflatoxin G1,Milk,2,0
+Aflatoxin G2,Butter,23,4
+Aflatoxin G2,Cheese,38,2
+Aflatoxin G2,Milk,2,0
+Aflatoxin M1,Butter,35,3
+Aflatoxin M1,Cheese,1066,261
+Aflatoxin M1,Cream,197,9
+Aflatoxin M1,Milk,18116,4327
+Cadmium,Butter,1190,394
+Cadmium,Cheese,4423,810
+Cadmium,Cream,1162,236
+Cadmium,Milk,10960,1678
+Lead,Butter,555,207
+Lead,Cheese,2846,1051
+Lead,Cream,675,204
+Lead,Milk,9821,2193
+Nitrate,Butter,1,0
+Nitrate,Cheese,1251,1096
+Nitrate,Milk,42,4
+Nitrite,Cheese,346,286
+Ochratoxin A,Cheese,86,14
+Ochratoxin A,Cream,1,0
+Ochratoxin A,Milk,20,11
